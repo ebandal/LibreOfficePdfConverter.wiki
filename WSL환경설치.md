@@ -29,11 +29,12 @@
 - 명령어창을 열고 LibreOfficePdfConverter를 실행합니다.
   ```
   C:\Users\ebandal> cd C:\PDFCONV
-  C:\PDFCONV>java -jar LibreOfficePdfConverter-0.0.1-SNAPSHOT.jar
+  C:\PDFCONV>java -Dfile.encoding=UTF-8 -jar LibreOfficePdfConverter-0.0.1-SNAPSHOT.jar
   ```
 - 브라우저를 실행하고 아래의 페이지를 엽니다.
   - http://localhost:8080/
   - ![image](https://github.com/ebandal/LibreOfficePdfConverter/assets/114871013/73d99005-e648-431c-8896-7b6f87b7e14e)
-
+- 변환할 파일을 드래그드롭 합니다.
+- 변환이 완료되면 "PDF보기"를 선택합니다.
 
 
